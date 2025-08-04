@@ -1,0 +1,11 @@
+const a=" hello world"
+let b=a.trim()
+console.log(a.toLowerCase())
+console.log(b.toUpperCase())
+console.log(a.replaceAll("l","o"))
+console.log(a.split(" "))
+console.log( a.split(" ").join(" "))
+console.log(x=a.trimStart())
+console.log(y=a.trimEnd())
+console.log(a.length)
+console.log(b.length)
